@@ -101,7 +101,6 @@
   "gui.scp_genesis.reader.type.id": "ID",
   "gui.scp_genesis.reader.type.keycard": "Keycard",
   "gui.scp_genesis.reader.type.locked": "Locked",
-  "item.scp_genesis.carbon_powder": "Metallurgical Coke",
   "item.scp_genesis.chromite": "Chromite",
   "item.scp_genesis.copycat_remover": "Copycat Remover",
   "item.scp_genesis.copycat_scraper": "Copycat Scraper",
